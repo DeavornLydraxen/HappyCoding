@@ -117,7 +117,9 @@ Kookeey 是第三方服务商示例，并非使用本 Skill 的强制要求。�
 
 如果仍不清楚账号订阅、Stash 或 YAML 配置方式，可以扫描下方二维码添加微信好友咨询：NumoonDum
 
-![微信联系方式二维码](assets/pic3.png)
+<p align="center">
+  <img src="assets/pic3.png" alt="微信联系方式二维码" width="320">
+</p>
 
 [二维码未显示时，点击直接查看微信联系方式图片](assets/pic3.png)
 
