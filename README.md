@@ -79,9 +79,9 @@ Skill 对已收录 AI 域名和已配置进程执行失败关闭，不会在代�
 
 购买页面示例：
 
-![Kookeey 静态数据中心代理购买页面](assets/pic.png)
+![Kookeey 静态数据中心代理购买页面](mihomo-ai-static-egress/assets/pic.png)
 
-[图片未显示时，点击直接查看购买页面截图](assets/pic.png)
+[图片未显示时，点击直接查看购买页面截图](mihomo-ai-static-egress/assets/pic.png)
 
 购买完成后，**已购线路明细** 与输入模板的对应关系如下：
 
@@ -96,9 +96,9 @@ Skill 对已收录 AI 域名和已配置进程执行失败关闭，不会在代�
 
 已购线路明细示例：
 
-![Kookeey 已购静态代理线路字段说明](assets/pic2.png)
+![Kookeey 已购静态代理线路字段说明](mihomo-ai-static-egress/assets/pic2.png)
 
-[第二张图片未显示时，点击直接查看已购线路明细截图](assets/pic2.png)
+[第二张图片未显示时，点击直接查看已购线路明细截图](mihomo-ai-static-egress/assets/pic2.png)
 
 Kookeey 是第三方服务商示例，并非使用本 Skill 的强制要求。其他能够提供 `socks5` 或 `http` 静态代理，并给出服务器、端口及认证信息的服务商也可以使用。
 
@@ -118,10 +118,10 @@ Kookeey 是第三方服务商示例，并非使用本 Skill 的强制要求。�
 如果仍不清楚账号订阅、Stash 或 YAML 配置方式，可以扫描下方二维码添加微信好友咨询：NumoonDum
 
 <p align="center">
-  <img src="assets/pic3.png" alt="微信联系方式二维码" width="320">
+  <img src="mihomo-ai-static-egress/assets/pic3.png" alt="微信联系方式二维码" width="320">
 </p>
 
-[二维码未显示时，点击直接查看微信联系方式图片](assets/pic3.png)
+[二维码未显示时，点击直接查看微信联系方式图片](mihomo-ai-static-egress/assets/pic3.png)
 
 
 ### 第一步：在 ChatGPT 中安装 Skill
@@ -272,11 +272,11 @@ Promotional link: [Open the Kookeey user portal](https://www.kookeey.net/clienta
 
 After signing in, choose **Static Data Center Proxy** in the left sidebar, open **Purchase Static Data Center Proxy**, select the United States and an exclusive IP, and preferably choose Socks5. If Http(s) is purchased, set `static_proxy.type` to `http`. Match the purchased UDP option with `static_proxy.udp`. After purchase, open the purchased-line details and copy the server hostname or IP, port, username, password, and actual static exit IP into the corresponding input fields.
 
-[View the included purchase-page screenshot](assets/pic.png)
+[View the included purchase-page screenshot](mihomo-ai-static-egress/assets/pic.png)
 
 The purchased-line fields map to the private input as follows: `Protocol` maps to `static_proxy.type`; `Inbound Domain` or `Inbound IP` maps to `static_proxy.server`; `Proxy Port` maps to `static_proxy.port`; `User/Pass` maps to `static_proxy.username` and `static_proxy.password`; and `Outbound IP` maps to `static_proxy.expected_exit_ip`. `Proxy ID` is only the provider's internal identifier and must not be used as the proxy server.
 
-[View the redacted purchased-line details screenshot](assets/pic2.png)
+[View the redacted purchased-line details screenshot](mihomo-ai-static-egress/assets/pic2.png)
 
 Kookeey is an optional third-party example. Any provider that supplies a compatible `socks5` or `http` static proxy and the required connection details may be used.
 
@@ -288,7 +288,7 @@ The Mac and iPhone paths are separate. This Skill configures mihomo TUN for Clau
 
 A consistent network exit does not guarantee account or payment success. Use legitimately owned accounts and payment instruments and follow applicable Apple, Anthropic, and local rules.
 
-For help with the subscription, Stash, or YAML configuration, use the included WeChat contact image: [view the WeChat QR code](assets/pic3.png).
+For help with the subscription, Stash, or YAML configuration, use the included WeChat contact image: [view the WeChat QR code](mihomo-ai-static-egress/assets/pic3.png).
 
 ### Install the Skill in ChatGPT
 
