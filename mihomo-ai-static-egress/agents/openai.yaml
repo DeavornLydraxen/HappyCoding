@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mihomo AI Static Egress"
+  short_description: "Configure fail-closed AI traffic through a static proxy"
+  default_prompt: "Install and verify mihomo on this Mac so recognized AI traffic uses an airport relay and static egress while all other traffic stays DIRECT. Keep secrets private and guide me through required input in chat."

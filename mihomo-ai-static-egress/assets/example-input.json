@@ -1,0 +1,51 @@
+{
+  "_field_requirements": {
+    "zh-CN": {
+      "subscription_url": "必填项：完整的 Clash/mihomo 格式机场订阅链接",
+      "static_proxy.type": "必填项：填写 socks5 或 http",
+      "static_proxy.server": "必填项：静态代理域名或 IP",
+      "static_proxy.port": "必填项：静态代理端口，范围 1-65535",
+      "static_proxy.username": "条件必填项：静态代理要求账号认证时必填；无认证时可删除",
+      "static_proxy.password": "条件必填项：静态代理要求账号认证时必填；无认证时可删除",
+      "static_proxy.expected_exit_ip": "强烈建议项：用于确认最终出口等于购买的静态 IP",
+      "all_other_fields": "可选项：已有默认值，可按需修改"
+    },
+    "en": {
+      "subscription_url": "Required: complete Clash/mihomo-compatible airport subscription URL",
+      "static_proxy.type": "Required: socks5 or http",
+      "static_proxy.server": "Required: static proxy hostname or IP address",
+      "static_proxy.port": "Required: static proxy port from 1 through 65535",
+      "static_proxy.username": "Conditionally required when the static proxy uses authentication; otherwise remove it",
+      "static_proxy.password": "Conditionally required when the static proxy uses authentication; otherwise remove it",
+      "static_proxy.expected_exit_ip": "Strongly recommended: verifies that the final exit matches the purchased static IP",
+      "all_other_fields": "Optional: defaults are provided and may be customized"
+    }
+  },
+  "subscription_url": "https://subscription.example.invalid/api/v1/subscribe?token=REPLACE_ME",
+  "static_proxy": {
+    "type": "socks5",
+    "server": "static-proxy.example.invalid",
+    "port": 1080,
+    "username": "REPLACE_ME",
+    "password": "REPLACE_ME",
+    "udp": true,
+    "expected_exit_ip": "203.0.113.10"
+  },
+  "names": {
+    "provider": "airport-provider",
+    "relay_group": "Airport Relay",
+    "static_proxy": "Static Egress",
+    "ai_group": "AI Static",
+    "direct_group": "Company Direct"
+  },
+  "relay": {
+    "filter": ".*",
+    "test_url": "https://www.gstatic.com/generate_204",
+    "interval": 300
+  },
+  "network_service": "Wi-Fi",
+  "direct_test_url": "https://www.google.com/generate_204",
+  "extra_ai_domains": [],
+  "extra_ai_process_names": [],
+  "extra_ai_process_path_regex": []
+}
