@@ -63,7 +63,7 @@ Skill 对已收录 AI 域名和已配置进程执行失败关闭，不会在代�
 
 ### 静态 IP 购买示例
 
-静态 IP 链接：[打开 Kookeey用户中心](https://www.kookeey.net/clientarea/#/user/login)
+静态 IP 链接：[打开 Kookeey用户中心](https://www.kookeey.com/?aff=40467957)
 
 购买路径：
 
